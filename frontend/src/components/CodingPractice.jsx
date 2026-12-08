@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react'
 import './CodingPractice.css'
-const API_URL = 'http://127.0.0.1:8000'
+const API_URL = 'https://aptoryx-ai-practice.onrender.com'
 
 const codingCategories = [
   {

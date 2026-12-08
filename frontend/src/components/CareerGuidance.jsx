@@ -20,7 +20,7 @@ function CareerGuidance() {
     setGuidance('')
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/career-guidance', {
+      const response = await fetch('https://aptoryx-ai-practice.onrender.com/career-guidance', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

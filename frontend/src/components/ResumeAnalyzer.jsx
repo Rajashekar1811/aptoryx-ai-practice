@@ -36,7 +36,7 @@ function ResumeAnalyzer({ onScoreUpdate, onResumeTextUpdate }) {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/analyze-resume',
+        'https://aptoryx-ai-practice.onrender.com/analyze-resume',
         {
           method: 'POST',
           body: formData

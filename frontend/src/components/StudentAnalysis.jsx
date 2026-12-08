@@ -27,7 +27,7 @@ const analyzeStudentSkillGap = async () => {
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:8000/analyze-skill-gap',
+      'https://aptoryx-ai-practice.onrender.com/analyze-skill-gap',
       {
         method: 'POST',
         headers: {

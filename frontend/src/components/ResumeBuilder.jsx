@@ -40,7 +40,7 @@ function ResumeBuilder() {
     setResume(null)
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/build-resume', {
+      const response = await fetch('https://aptoryx-ai-practice.onrender.com/build-resume', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

@@ -23,7 +23,7 @@ function JobMatcher() {
     setResult('')
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/match-jobs', {
+      const response = await fetch('https://aptoryx-ai-practice.onrender.com/match-jobs', {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

@@ -125,7 +125,7 @@ const evaluateAnswer = async () => {
     setEvaluation('')
 
     const response = await fetch(
-      'http://127.0.0.1:8000/evaluate-interview',
+      'https://aptoryx-ai-practice.onrender.com/evaluate-interview',
       {
         method: 'POST',
         headers: {
@@ -181,7 +181,7 @@ const generateNextQuestion = async () => {
     setError('')
 
     const response = await fetch(
-      'http://127.0.0.1:8000/next-interview-question',
+      'https://aptoryx-ai-practice.onrender.com/next-interview-question',
       {
         method: 'POST',
         headers: {

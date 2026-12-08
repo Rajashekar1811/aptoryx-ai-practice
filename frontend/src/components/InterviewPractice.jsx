@@ -265,7 +265,7 @@ const scores = questionScores.filter(
 
   const highestScore = scores.length ? Math.max(...scores) : 0
   const lowestScore = scores.length ? Math.min(...scores) : 0
-  
+
 // Extract AI strengths and improvement areas
 
 const extractAIInsights = (heading) => {
@@ -338,7 +338,7 @@ if (
   setEvaluationError('')
 
   try {
-    const response = await fetch('http://127.0.0.1:8000/evaluate-interview', {
+    const response = await fetch('https://aptoryx-ai-practice.onrender.com/evaluate-interview', {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json'
@@ -402,7 +402,7 @@ const generateResumeQuestions = async () => {
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:8000/generate-resume-questions',
+      'https://aptoryx-ai-practice.onrender.com/generate-resume-questions',
       {
         method: 'POST',
         headers: {
