@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+venv/
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+piston-data/
+piston-data-backup-*/
+.git/
+
+# Local development and backup files
+piston-source/
+piston-container-inspect-backup-*.json
+test.v
