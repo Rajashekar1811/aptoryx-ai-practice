@@ -1,9 +1,8 @@
-﻿import { useState, useEffect, useRef } from 'react'
+import { API_URL } from '../api'
+import { useState, useEffect, useRef } from 'react'
 import Editor from '@monaco-editor/react'
 import { Mic, MessageCircle, PencilRuler, ClipboardList, CheckCircle2, ChevronDown, ChevronRight, Play, LoaderCircle, Send, Bug, Activity, Eye, Variable, Layers, GitBranch } from 'lucide-react'
 import './CodingPractice.css'
-const API_URL = 'http://127.0.0.1:8001'
-
 export const codingCategories = [
   {
     id: 'programming',

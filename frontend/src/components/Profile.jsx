@@ -1,7 +1,6 @@
-﻿import { useEffect, useMemo, useState } from 'react'
+import { API_URL } from '../api'
+import { useEffect, useMemo, useState } from 'react'
 import { UserRound, Mail, Languages, Volume2, Crown, ShieldCheck, LogOut, Save } from 'lucide-react'
-
-const API_URL = 'http://127.0.0.1:8001'
 
 function Profile({ student, onLogout, tutorLanguage, setTutorLanguage, tutorVoice, setTutorVoice }) {
   const [voices, setVoices] = useState([])

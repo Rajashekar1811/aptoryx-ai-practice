@@ -1,3 +1,4 @@
+import { API_URL } from '../api'
 import React, { useState } from 'react'
 import ReactMarkdown from 'react-markdown'
 
@@ -27,7 +28,7 @@ const analyzeStudentSkillGap = async () => {
 
   try {
     const response = await fetch(
-      'http://127.0.0.1:8000/analyze-skill-gap',
+      `${API_URL}/analyze-skill-gap`,
       {
         method: 'POST',
         headers: {

@@ -1,4 +1,4 @@
-﻿import math
+import math
 import os
 import json
 import hashlib
@@ -263,12 +263,19 @@ class CodingInterviewEvaluateRequest(BaseModel):
     code: str = Field(min_length=1, max_length=12000)
     language: str = Field(min_length=1, max_length=50)
 
+cors_origins = [
+    origin.strip().rstrip("/")
+    for origin in os.getenv("CORS_ORIGINS", "").split(",")
+    if origin.strip()
+]
+cors_origins.extend([
+    "http://localhost:5173",
+    "http://localhost:5174"
+])
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=[
-        "http://localhost:5173",
-        "http://localhost:5174"
-    ],
+    allow_origins=list(dict.fromkeys(cors_origins)),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

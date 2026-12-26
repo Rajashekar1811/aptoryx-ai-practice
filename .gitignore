@@ -35,3 +35,6 @@ frontend/*-check.txt
 *_backup.*
 /piston-container-inspect-backup-*.json
 /test.v
+
+# Local deployment backups
+frontend/deployment-backups/

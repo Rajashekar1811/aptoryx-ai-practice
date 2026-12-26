@@ -1,3 +1,4 @@
+import { API_URL } from '../api'
 
 import React, { useMemo, useState, useRef } from 'react'
 import { useEffect } from 'react'
@@ -7,8 +8,6 @@ import {
   Volume2, Pause, Play, RotateCcw
 } from 'lucide-react'
 import './AITutor.css'
-
-const API_URL = 'http://127.0.0.1:8001'
 
 const learningCategories = [
   {

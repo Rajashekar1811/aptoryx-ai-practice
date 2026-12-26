@@ -1,8 +1,7 @@
-﻿import { useState } from 'react'
+import { API_URL } from '../api'
+import { useState } from 'react'
 import { Sparkles, Mail, Lock, User, ArrowRight, Eye, EyeOff } from 'lucide-react'
 import './Auth.css'
-
-const API_URL = 'http://127.0.0.1:8000'
 
 function Auth({ onLogin }) {
   const [isSignup, setIsSignup] = useState(false)

@@ -1,7 +1,6 @@
-﻿import { useState, useEffect } from 'react'
+import { API_URL } from '../api'
+import { useState, useEffect } from 'react'
 import { problemsByCategory, testCasesByProblem, templates, runtimeVersions } from './CodingPractice'
-
-const API_URL = 'http://127.0.0.1:8001'
 
 const interviewDomains = {
   Programming: ['Python', 'C', 'C++', 'Java', 'JavaScript', 'C#', 'Go', 'Kotlin', 'Rust', 'PHP'],

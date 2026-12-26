@@ -1,3 +1,4 @@
+import { API_URL } from '../api'
 import { useState } from 'react'
 import ReactMarkdown from 'react-markdown'
 function CareerGuidance() {
@@ -20,7 +21,7 @@ function CareerGuidance() {
     setGuidance('')
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/career-guidance', {
+      const response = await fetch(`${API_URL}/career-guidance`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'

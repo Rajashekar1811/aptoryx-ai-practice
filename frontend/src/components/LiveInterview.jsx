@@ -1,3 +1,4 @@
+import { API_URL } from '../api'
 
 import { useEffect, useRef, useState } from 'react'
 
@@ -125,7 +126,7 @@ const evaluateAnswer = async () => {
     setEvaluation('')
 
     const response = await fetch(
-      'http://127.0.0.1:8000/evaluate-interview',
+      `${API_URL}/evaluate-interview`,
       {
         method: 'POST',
         headers: {
@@ -181,7 +182,7 @@ const generateNextQuestion = async () => {
     setError('')
 
     const response = await fetch(
-      'http://127.0.0.1:8000/next-interview-question',
+      `${API_URL}/next-interview-question`,
       {
         method: 'POST',
         headers: {

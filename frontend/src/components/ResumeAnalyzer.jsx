@@ -1,3 +1,4 @@
+import { API_URL } from '../api'
 
 import { useState, useEffect } from 'react'
 import ReactMarkdown from 'react-markdown'
@@ -36,7 +37,7 @@ function ResumeAnalyzer({ onScoreUpdate, onResumeTextUpdate }) {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/analyze-resume',
+        `${API_URL}/analyze-resume`,
         {
           method: 'POST',
           body: formData

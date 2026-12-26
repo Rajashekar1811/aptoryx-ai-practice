@@ -1,3 +1,4 @@
+import { API_URL } from '../api'
 import { useState } from 'react'
 import ReactMarkdown from 'react-markdown'
 
@@ -21,7 +22,7 @@ function LearningRoadmap() {
 
     try {
       const response = await fetch(
-        'http://127.0.0.1:8000/learning-roadmap',
+        `${API_URL}/learning-roadmap`,
         {
           method: 'POST',
           headers: {

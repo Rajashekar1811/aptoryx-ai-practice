@@ -1,3 +1,4 @@
+import { API_URL } from '../api'
 
 import { useState } from 'react'
 import ReactMarkdown from 'react-markdown'
@@ -23,7 +24,7 @@ function JobMatcher() {
     setResult('')
 
     try {
-      const response = await fetch('http://127.0.0.1:8000/match-jobs', {
+      const response = await fetch(`${API_URL}/match-jobs`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json'
