@@ -1,0 +1,37 @@
+# API secrets
+.env
+backend/.env
+
+# Python
+backend/venv/
+__pycache__/
+*.pyc
+
+# React
+frontend/node_modules/
+frontend/dist/
+
+# Additional environment and build files
+.env.*
+!.env.example
+venv/
+.venv/
+node_modules/
+dist/
+# Deployment safety
+*.bak
+*.db
+*.sqlite
+*.sqlite3
+backend/main_backup.py
+backend/1p.txt
+backend/__pycache__/
+piston-data-backup-*/
+piston-source/
+frontend/*-check.txt
+
+# Extra development backups and debug files
+*.backup
+*_backup.*
+/piston-container-inspect-backup-*.json
+/test.v
