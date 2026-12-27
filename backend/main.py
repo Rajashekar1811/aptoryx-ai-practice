@@ -195,7 +195,7 @@ async def signup(request: SignupRequest):
     name = request.name.strip()
     email = request.email.strip().lower()
 
-    if not re.match(r"^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$", email):
+    if not re.match(r"^[^@\s]+@[^@\s]+\.[^@\s]+$", email):
         raise HTTPException(status_code=400, detail="Enter a valid email address.")
 
     connection = get_auth_connection()
