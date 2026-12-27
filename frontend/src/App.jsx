@@ -2,6 +2,7 @@
 import { useState, useEffect } from 'react'
 import ResumeAnalyzer from './components/ResumeAnalyzer'
 import './App.css'
+import './phone mode.css'
 import InterviewPractice from "./components/InterviewPractice";
 import CareerGuidance from './components/CareerGuidance'
 import SkillGapAnalyzer from './components/SkillGapAnalyzer'
